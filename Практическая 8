@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int c, w;
+    while(true) {
+        cout << "[+] Переводчик\n[1] Русские\n[2] Английские\n[3] Выйти\nВыберите: ";
+        cin >> c;
+        switch(c) {
+            case 1:
+                cout << "[1] Дом\n[2] Дорога\nВыберите: ";
+                cin >> w;
+                switch(w) {
+                    case 1: cout << "дом -> house\n\n"; break;
+                    case 2: cout << "дорога -> road\n\n"; break;
+                    default: cout << "Ошибка\n\n"; break;
+                }
+                break;
+            case 2:
+                cout << "[1] House\n[2] Road\nВыберите: ";
+                cin >> w;
+                switch(w) {
+                    case 1: cout << "house -> дом\n\n"; break;
+                    case 2: cout << "road -> дорога\n\n"; break;
+                    default: cout << "Ошибка\n\n"; break;
+                }
+                break;
+            case 3: return 0;
+            default: cout << "Ошибка\n\n"; break;
+        }
+    }
+}
